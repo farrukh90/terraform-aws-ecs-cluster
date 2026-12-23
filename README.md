@@ -5,7 +5,6 @@
 ```
 module "ecs-cluster" {
   source            = "farrukh90/ecs-cluster/aws"
-  version           = "0.0.1"
   name              = "cluster_name"
   containerInsights = "enabled"
 }
